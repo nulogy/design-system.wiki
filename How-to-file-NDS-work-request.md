@@ -16,7 +16,7 @@ The execution of work requests is not limited to Design Ops and anybody is able 
 
 If you are relying on DesignOps for completion of the request please refer to the table below for estimated first response and completion time. Please note that these are estimates and that the actual completion date is affected by the complexity of the request and its priority.
 
-###### Last updated: Oct-12-2023
+Last updated: Oct-12-2023
 |   |First response|Completion|
 |---|---|---|
 |Bugs|End of day|5 days|
@@ -24,18 +24,18 @@ If you are relying on DesignOps for completion of the request please refer to th
 |Consult|1 business day|10 business days|
 
 ## Common scenarios
-### You found a bug and want to fix it yourself
+### 1. You found a bug and want to fix it yourself
 1. **You** submit a bug fix request indicating that you want to fix it (status: triage)
 1. Design Ops confirms that the bug indeed exists (status: open), or that it doesn’t (status: closed)
 1. **You** fix the bug (status: in progress)
 1. **You** submit a PR when completed (status: in review)
 1. Design Ops or **you** merge fix/release (status: completed)
 
-### You found a bug and want DesignOps to fix it
+### 2. You found a bug and want DesignOps to fix it
 1. **You** submit a request (status: triage)
 1. **You** monitor request status change (status: closed, open, in progress, in review, completed)
 
-### You want to enhance the functionality or behaviour of an existing component or build a new component
+### 3. You want to enhance the functionality or behaviour of an existing component or build a new component
 1. **You** align with designer on your team on the requirements
 1. **You** submit a Feature request indicating that you want to work on it (status: triage)
 1. Design/Design Ops decide if new component/functionality should be included in NDS or be local to your application (status: open, closed)
@@ -43,14 +43,14 @@ If you are relying on DesignOps for completion of the request please refer to th
 1. **You** submit a PR when completed (status: in review)
 1. Design Ops or **you** merge fix/release (status: completed)
 
-### You want DesignOps to enhance the functionality or behaviour of existing components or build a new component
+### 4. You want DesignOps to enhance the functionality or behaviour of existing components or build a new component
 1. **You** submit a request (status: triage)
 1. **You** monitor request status change (status: closed, open, in progress, in review, completed)
 
-### You want to consult or need support with anything NDS-related
+### 5. You want to consult or need support with anything NDS-related
 1. **You** submit a request (status: triage)
 1. **You** will be contacted by Design Ops with a proposal (status: open, closed, in progress, completed)
 
-### Miscellaneous request
+### 6. Miscellaneous request
 1. **You** submit a request (status: triage)
 1. **You** will be contacted by Design Ops with a proposal (status: open, closed, in progress, completed)
