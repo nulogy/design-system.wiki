@@ -1,0 +1,56 @@
+## NDS work requests
+NDS work requests are collected and monitored in [GitHub Issues](https://github.com/nulogy/design-system/issues).
+
+## Types of requests
+There are **4 types of requests**:
+
+- Bug report » _"I found problem with NDS"_
+- Feature request » _"I need new functionality/behaviour added to an existing component or a new component"_
+- Support request » _"I need help or consultation"_
+- Miscellaneous request » _"I don’t know how to classify this request"_
+
+## Process
+After filing the ticket Design Ops group with review the request within 1 business day and get back with a plan for execution or an alternative proposal.
+
+The execution of work requests is not limited to Design Ops and anybody is able to execute open work requests. When filling a request you will be asked to specify if you want to work on the issue or if you would prefer Design Ops to work on it. **It is important to get a go-ahead from Design Ops before executing the request to prevent duplication of efforts and the introduction of undesirable components, functionalities, or behaviours**.
+
+If you are relying on DesignOps for completion of the request please refer to the table below for estimated first response and completion time. Please note that these are estimates and that the actual completion date is affected by the complexity of the request and its priority.
+
+###### Last updated: Oct-12-2023
+|   |First response|Completion|
+|---|---|---|
+|Bugs|End of day|5 days|
+|Feature request|1 business day|20 business days|
+|Consult|1 business day|10 business days|
+
+## Common scenarios
+### You found a bug and want to fix it yourself
+1. **You** submit a bug fix request indicating that you want to fix it (status: triage)
+1. Design Ops confirms that the bug indeed exists (status: open), or that it doesn’t (status: closed)
+1. **You** fix the bug (status: in progress)
+1. **You** submit a PR when completed (status: in review)
+1. Design Ops or **you* merge fix/release (status: completed)
+
+### You found a bug and want DesignOps to fix it
+1. **You** submit a request (status: triage)
+1. **You** monitor request status change (status: closed, open, in progress, in review, completed)
+
+### You want to enhance the functionality or behaviour of an existing component or build a new component
+1. **You** align with designer on your team on the requirements
+1. **You** submit a Feature request indicating that you want to work on it (status: triage)
+1. Design/Design Ops decide if new component/functionality should be included in NDS or be local to your application (status: open, closed)
+1. **You** execute work (status: in progress)
+1. **You** submit a PR when completed (status: in review)
+1. Design Ops or **you* merge fix/release (status: completed)
+
+### You want DesignOps to enhance the functionality or behaviour of existing components or build a new component
+1. **You** submit a request (status: triage)
+1. **You** monitor request status change (status: closed, open, in progress, in review, completed)
+
+### You want to consult or need support with anything NDS-related
+1. **You** submit a request (status: triage)
+1. **You** will be contacted by Design Ops with a proposal (status: open, closed, in progress, completed)
+
+### Miscellaneous request
+1. **You** submit a request (status: triage)
+1. **You** will be contacted by Design Ops with a proposal (status: open, closed, in progress, completed)
