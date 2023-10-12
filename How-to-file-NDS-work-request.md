@@ -4,7 +4,7 @@ NDS work requests are collected and monitored in [GitHub Issues](https://github.
 ## Types of requests
 There are **4 types of requests**:
 
-- Bug report » _"I found problem with NDS"_
+- Bug report » _"I found a problem with NDS"_
 - Feature request » _"I need new functionality/behaviour added to an existing component or a new component"_
 - Support request » _"I need help or consultation"_
 - Miscellaneous request » _"I don’t know how to classify this request"_
