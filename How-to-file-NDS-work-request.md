@@ -29,7 +29,7 @@ If you are relying on DesignOps for completion of the request please refer to th
 1. Design Ops confirms that the bug indeed exists (status: open), or that it doesn’t (status: closed)
 1. **You** fix the bug (status: in progress)
 1. **You** submit a PR when completed (status: in review)
-1. Design Ops or **you* merge fix/release (status: completed)
+1. Design Ops or **you** merge fix/release (status: completed)
 
 ### You found a bug and want DesignOps to fix it
 1. **You** submit a request (status: triage)
@@ -41,7 +41,7 @@ If you are relying on DesignOps for completion of the request please refer to th
 1. Design/Design Ops decide if new component/functionality should be included in NDS or be local to your application (status: open, closed)
 1. **You** execute work (status: in progress)
 1. **You** submit a PR when completed (status: in review)
-1. Design Ops or **you* merge fix/release (status: completed)
+1. Design Ops or **you** merge fix/release (status: completed)
 
 ### You want DesignOps to enhance the functionality or behaviour of existing components or build a new component
 1. **You** submit a request (status: triage)
