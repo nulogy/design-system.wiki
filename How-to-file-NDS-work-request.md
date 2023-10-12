@@ -25,19 +25,21 @@ Last updated: Oct-12-2023
 |Feature request|1 business day|20 business days|
 |Consult|1 business day|10 business days|
 
+The best way to **monitor the progress** of work requests is through [board](https://github.com/orgs/nulogy/projects/1/views/1?layout=board) or [table](https://github.com/orgs/nulogy/projects/1/views/1) view of the NDS work request project.
+
 ## Common scenarios
-### 1. You found a bug and want to fix it yourself
+#### 1. You found a bug and want to fix it yourself
 1. **You** submit a bug fix request indicating that you want to fix it (status: triage)
 1. Design Ops confirms that the bug indeed exists (status: open), or that it doesn’t (status: closed)
 1. **You** fix the bug (status: in progress)
 1. **You** submit a PR when completed (status: in review)
 1. Design Ops or **you** merge fix/release (status: completed)
 
-### 2. You found a bug and want DesignOps to fix it
+#### 2. You found a bug and want DesignOps to fix it
 1. **You** submit a request (status: triage)
 1. **You** monitor request status change (status: closed, open, in progress, in review, completed)
 
-### 3. You want to enhance the functionality or behaviour of an existing component or build a new component
+#### 3. You want to enhance the functionality or behaviour of an existing component or build a new component
 1. **You** align with designer on your team on the requirements
 1. **You** submit a Feature request indicating that you want to work on it (status: triage)
 1. Design/Design Ops decide if new component/functionality should be included in NDS or be local to your application (status: open, closed)
@@ -45,17 +47,14 @@ Last updated: Oct-12-2023
 1. **You** submit a PR when completed (status: in review)
 1. Design Ops or **you** merge fix/release (status: completed)
 
-### 4. You want DesignOps to enhance the functionality or behaviour of existing components or build a new component
+#### 4. You want DesignOps to enhance the functionality or behaviour of existing components or build a new component
 1. **You** submit a request (status: triage)
 1. **You** monitor request status change (status: closed, open, in progress, in review, completed)
 
-### 5. You want to consult or need support with anything NDS-related
+#### 5. You want to consult or need support with anything NDS-related
 1. **You** submit a request (status: triage)
 1. **You** will be contacted by Design Ops with a proposal (status: open, closed, in progress, completed)
 
-### 6. Miscellaneous request
+#### 6. Miscellaneous request
 1. **You** submit a request (status: triage)
 1. **You** will be contacted by Design Ops with a proposal (status: open, closed, in progress, completed)
-
-## Monitoring the progress of work requests
-The best way to see the progress of work requests is through [board](https://github.com/orgs/nulogy/projects/1/views/1?layout=board) or [table](https://github.com/orgs/nulogy/projects/1/views/1) view of the NDS work request project.
