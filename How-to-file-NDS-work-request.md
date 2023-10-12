@@ -12,9 +12,11 @@ There are **4 types of requests**:
 ## Process
 After filing the ticket Design Ops group with review the request within 1 business day and get back with a plan for execution or an alternative proposal.
 
-The execution of work requests is not limited to Design Ops and anybody is able to execute open work requests. When filling a request you will be asked to specify if you want to work on the issue or if you would prefer Design Ops to work on it. **It is important to get a go-ahead from Design Ops before executing the request to prevent duplication of efforts and the introduction of undesirable components, functionalities, or behaviours**.
+The execution of work requests is not limited to Design Ops and anybody is able to execute open work requests. When filling a request you will be asked to specify if you want to work on the issue or if you would prefer Design Ops to work on it.
 
-If you are relying on DesignOps for completion of the request please refer to the table below for estimated first response and completion time. Please note that these are estimates and that the actual completion date is affected by the complexity of the request and its priority.
+If you decide to work on the request yourself, someone from Design Ops will review and assign the request to you. Make sure the request has been assigned to you before starting to work on it to prevent duplication of efforts and the introduction of undesirable components, functionalities, or behaviors.
+
+If you are relying on Design Ops for completion of the request please refer to the table below for estimated first response and completion time. Please note that these are estimates and that the actual completion date is affected by the complexity of the request and its priority.
 
 Last updated: Oct-12-2023
 |   |First response|Completion|
@@ -54,3 +56,6 @@ Last updated: Oct-12-2023
 ### 6. Miscellaneous request
 1. **You** submit a request (status: triage)
 1. **You** will be contacted by Design Ops with a proposal (status: open, closed, in progress, completed)
+
+## Monitoring the progress of work requests
+The best way to see the progress of work requests is through [board](https://github.com/orgs/nulogy/projects/1/views/1?layout=board) or [table](https://github.com/orgs/nulogy/projects/1/views/1) view of the NDS work request project.
