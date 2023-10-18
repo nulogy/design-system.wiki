@@ -1,7 +1,7 @@
 ## NDS work requests
 NDS work requests are collected and monitored in [GitHub Issues](https://github.com/nulogy/design-system/issues).
 
-![Screenshot 2023-10-18 at 11 43 59 AM](https://github.com/nulogy/design-system/assets/39559724/f6784aa2-6dcc-41be-ba65-4fb673a45320)
+![Screenshot 2023-10-18 at 11 54 55 AM](https://github.com/nulogy/design-system/assets/39559724/4100f134-593b-4b4c-96ea-375f16f89c51)
 
 ## Types of requests
 There are **4 types of requests**:
@@ -11,8 +11,7 @@ There are **4 types of requests**:
 - Support request » _"I need help or consultation"_
 - Miscellaneous request » _"I don’t know how to classify this request"_
 
-![Screenshot 2023-10-18 at 11 44 12 AM](https://github.com/nulogy/design-system/assets/39559724/4d40b28c-6d83-4cbd-8301-cddc1232503a)
-![Screenshot 2023-10-18 at 11 45 10 AM](https://github.com/nulogy/design-system/assets/39559724/83094673-9a5b-4b06-b39b-b6d433376fa4)
+![Screenshot 2023-10-18 at 11 55 34 AM](https://github.com/nulogy/design-system/assets/39559724/7494748e-326b-4342-bb28-fad57e1e73e4)
 
 ## Process
 After filing the ticket Design Ops group with review the request within 1 business day and get back with a plan for execution or an alternative proposal.
