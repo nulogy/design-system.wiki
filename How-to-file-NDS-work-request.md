@@ -1,6 +1,8 @@
 ## NDS work requests
 NDS work requests are collected and monitored in [GitHub Issues](https://github.com/nulogy/design-system/issues).
 
+![Screenshot 2023-10-18 at 11 43 59 AM](https://github.com/nulogy/design-system/assets/39559724/f6784aa2-6dcc-41be-ba65-4fb673a45320)
+
 ## Types of requests
 There are **4 types of requests**:
 
