@@ -22,8 +22,8 @@ Last updated: Oct-12-2023
 |   |First response|Completion|
 |---|---|---|
 |Bugs|End of day|5 days|
-|Feature request|1 business day|20 business days|
-|Consult|1 business day|10 business days|
+|Feature request|1 business day|N/A|
+|Consult|1 business day|N/A|
 
 The best way to **monitor the progress** of work requests is through [board](https://github.com/orgs/nulogy/projects/1/views/1?layout=board) or [table](https://github.com/orgs/nulogy/projects/1/views/1) view of the NDS work request project.
 
