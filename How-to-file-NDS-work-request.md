@@ -11,6 +11,9 @@ There are **4 types of requests**:
 - Support request » _"I need help or consultation"_
 - Miscellaneous request » _"I don’t know how to classify this request"_
 
+![Screenshot 2023-10-18 at 11 44 12 AM](https://github.com/nulogy/design-system/assets/39559724/4d40b28c-6d83-4cbd-8301-cddc1232503a)
+![Screenshot 2023-10-18 at 11 45 10 AM](https://github.com/nulogy/design-system/assets/39559724/83094673-9a5b-4b06-b39b-b6d433376fa4)
+
 ## Process
 After filing the ticket Design Ops group with review the request within 1 business day and get back with a plan for execution or an alternative proposal.
 
