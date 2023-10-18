@@ -34,9 +34,8 @@ The best way to **monitor the progress** of work requests is through [board](htt
 
 ## Common scenarios
 #### 1. You found a bug and want to fix it yourself
-1. **Y
+1. **You** submit a bug fix request indicating that you want to fix it (status: triage)
 ![Screenshot 2023-10-18 at 12 05 29 PM](https://github.com/nulogy/design-system/assets/39559724/02e19920-c254-4a92-8fe5-8483b4326353)
-ou** submit a bug fix request indicating that you want to fix it (status: triage)
 
 1. Design Ops confirms that the bug indeed exists (status: open), or that it doesn’t (status: closed)
 1. **You** fix the bug (status: in progress)
@@ -57,6 +56,8 @@ ou** submit a bug fix request indicating that you want to fix it (status: triage
 
 #### 4. You want DesignOps to enhance the functionality or behaviour of existing components or build a new component
 1. **You** submit a request (status: triage)
+![Screenshot 2023-10-18 at 12 05 45 PM](https://github.com/nulogy/design-system/assets/39559724/74422da4-5f33-4772-97ed-f7fb2a515373)
+
 1. **You** monitor request status change (status: closed, open, in progress, in review, completed)
 
 #### 5. You want to consult or need support with anything NDS-related
