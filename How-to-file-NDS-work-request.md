@@ -26,7 +26,7 @@ If you are relying on Design Ops for completion of the request please refer to t
 Last updated: Oct-12-2023
 |   |First response|Completion|
 |---|---|---|
-|Bugs|End of day|5 days|
+|Bugs|End of day|1 business day|
 |Feature request|1 business day|N/A|
 |Consult|1 business day|N/A|
 
